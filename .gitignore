@@ -258,3 +258,7 @@ venv/
 
 # Python Package
 .venv
+
+# MLflow
+mlartifacts/
+mlflow.db
