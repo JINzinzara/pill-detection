@@ -262,3 +262,6 @@ venv/
 # MLflow
 mlartifacts/
 mlflow.db
+
+# mlpackage
+exports/
