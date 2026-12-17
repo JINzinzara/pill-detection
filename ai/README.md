@@ -163,3 +163,7 @@ python model_converter.py
 
 `runs/detect/{model_name}*/weights/best.pt`를 CoreML(`.mlpackage`)로 변환합니다. 변환된 파일은 `Pillaw/App/Resources/yolo.mlpackage` 경로로 옮겨야 iOS 앱에서 인식합니다.
 
+
+### 4-6. MLflow 실험 기록 · Registry · 배포 관문 (개인 add-on)
+
+팀 프로젝트 이후 실험 기록(MLflow Tracking), 모델 버전 관리(Model Registry), 배포 관문(규칙 통과 시에만 `champion` 승격 → 클래스 이름 대조 후 CoreML 변환)을 추가했습니다. 사용법과 결과는 [MLFLOW.md](MLFLOW.md)에 정리했습니다.
